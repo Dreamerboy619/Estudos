@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+
+    <style>
+    /* 
+        # = id
+        . = class
+        : = pseduo-class
+        :: = pseudo-element
+        > = children
+    */ 
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        }
+    a {
+        text-decoration: none;
+        color: rgb(236, 7, 7);
+    }
+
+  /*OBS: O ":visited" nao estava  a operar entao removi!*/
+
+    a:hover {
+        text-decoration: underline ;
+        color: black;
+    }
+    a:active {
+        color: blue;
+    }
+    a::before{
+        content: ' =>';
+    }
+    a::after{
+        content: ' <=';
+    }
+
+    </style>
+</head>
+<body>
+    <h1>Personalizando Links</h1>
+    <ul>
+        <li><a href="https://gustavoguanabara.github.io" target="_blank"> Requesitorio Github</a></li>
+        <li><a href="https://www.youtube.com" target="_blank"> Canal do Youtube</a></li>
+        
+      <li><a href="https://www.cursonemvideo.com" target="_blank"> Site do Cursoemvideo</a></li>
+    
+    </ul>
+
+    
+</body>
+</html>
